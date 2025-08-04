@@ -2,17 +2,6 @@
 
 Follow our journey as we build DNDHUBS DOMSpecs, managed by DNDHUBS LIMITED (`https://dndhubs.com`), from concept to reality. This is our story, shared openly with the community.
 
-## Latest Updates
-
-{% for post in site.journey reversed %}
-### [{{ post.title }}]({{ post.url }})
-*{{ post.date | date: "%B %d, %Y" }}*
-
-{{ post.excerpt }}
-
-[Read more →]({{ post.url }})
-{% endfor %}
-
 ## Timeline
 
 ### 2025
